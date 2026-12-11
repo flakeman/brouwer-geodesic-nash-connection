@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "«brouwer-geodesic-nash-connection»",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
